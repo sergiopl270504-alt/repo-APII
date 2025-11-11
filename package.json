@@ -1,0 +1,19 @@
+{
+  "name": "taskflow-api-web",
+  "version": "1.0.0",
+  "description": "API para TaskFlow Solutions",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0",
+    "bcryptjs": "^2.4.0",
+    "jsonwebtoken": "^9.0.0",
+    "cors": "^2.8.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
